@@ -1,1 +1,0 @@
-Daily scrum meeting agenda and meeting details
