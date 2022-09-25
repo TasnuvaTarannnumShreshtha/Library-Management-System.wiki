@@ -59,3 +59,19 @@ I will be able to issue books for users through the system.
 * If the person(user) is not registered under the system.
 * If the book does not exist
 * If the book is not available currently.
+
+
+# Addition/ Modification of user details
+As an admin,
+I will be able to issue books for users through the system.
+
+## Confirmation/Acceptance
+* Admin is able to issue a book for a registered user of the system with the help of their respective IDs.
+
+## Failing Criteria
+* If the user has not returned previously issued books
+* If the user has penalties agianst him/her
+* If there are requests pending for that particular book
+* If the person(user) is not registered under the system.
+* If the book does not exist
+* If the book is not available currently.
