@@ -75,3 +75,7 @@ I will be able to issue books for users through the system.
 * If the person(user) is not registered under the system.
 * If the book does not exist
 * If the book is not available currently.
+
+
+# Change User Password
+# Admin Logout
