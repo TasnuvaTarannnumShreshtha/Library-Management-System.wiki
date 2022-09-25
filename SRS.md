@@ -164,6 +164,10 @@ Description: Users will need to register/register first. There are two different
 * 	Input: Enter the identification number(id) and password provided.
 * 	Output: The user will be able to use the features of software.
 
+
+## 4.3  Admin Dashboard
+*       Contain panels that allow admins to control other features such as book search, add books, issue books etc. 
+
 ##  4.4	Add Books
 * 	Input: Enter the details of the books such as names, author, edition, quantity.
 * 	Output: confirmation of addition.
@@ -175,49 +179,58 @@ Description: Users will need to register/register first. There are two different
 ##  4.6	Update/Edit Book details
 * 	The librarian will be able to edit the book details and the number of books that are available
 * 	The user will be able to see after the update/Edit
+*       Add/Change Book Categories
+*	Add/Change Book Authors
 
-##  4.7    Book Requests
+
+##  4.7 View details of user/ Make changes to user details
+*       View registered users
+*       Make changes to user details 
+
+
+##  4.7 Book Requests
 * 	The user will be able to request for a book if it is unavailable.
 
-##  4.8     Book Issue
+
+##  4.8 Book Issue
 * 	Description: If the books are available, then the books can be issued.
 * 	Book Limit: The System can issue 5 books at a time to one user. But The user cannot take more than five books at a single issue.
 * 	Deadline: The maximum time-period of an issued book is one week. So, if it exceeds the time limit then a fine would be imposed.
 * 	Input: click the book the user wants.
 * 	Output: confirmation for book issue and apology for failure in issue.
 
-##  4.9     Books Renew
+##  4.9 Books Renew
 * 	Description: This system allows this unique feature where the user can extend their time limits of issued books without any hassle.
 * 	State: Book is issued and is about to reach the date of return.  
 * 	Input: Select the book to be renewed.
 * 	Output: confirmation message.
 * 	Processing: If the issued book is already reserved by another user, then an error message will be sent and if not, then a confirmation message will be displayed.
 
-##  4.10    Automated reminders to users for book return
+## 4.1  Automated reminders to users for book return
 * 	Description: When the time of book issue is about to reach the deadline, the system will automatically remind the users to return their books on their profile.
 * 	Input: Return the book to the library.
 * 	Output: The issued list will be updated, and the returned book will be listed out.
  
-##  4.1     Alerts on Fine on user profile
+##  4.1 Alerts on Fine on user profile
 * 	Processing: If the book issue crossed the date of return and the user did not renew it, then fine will be applied by 50 taka per day and will be visible both at user profile and librarian profile.
 * 	Condition: So, to issue next books further, the user must clear all the dues.
 * 	Input: check for the fines.
 * 	Output: Details about fines on different books issued by the user.
 
-## 4.12   Return Book
-* 	Input: Return the book to the library.
-* 	Output: The issued list will be updated, and the returned book will be listed out. 
+##  4.12 Return Book
+* 	 Input: Return the book to the library.
+* 	 Output: The issued list will be updated, and the returned book will be listed out. 
 
-## 4.13      History of issued books by users
-* 	Description: This system will provide a database-based user history where all the book records will be updated automatically. This is a unique feature of this system where the user can see that till now how many books, he/she has read.
+##  4.13 History of issued books by users
+* 	 Description: This system will provide a database-based user history where all the book records will be updated automatically. This is a unique feature of this system where the user can see that till now how many books, he/she has read.
 
-## 4.14      User profile
-* 	Users can manage her own profile in this system. And also he/she can update his and her personal information.
-* 	A user can also request for a book using her own profile.
+##  4.14 User profile
+* 	 Users can manage her own profile in this system. And also he/she can update his and her personal information.
+* 	 A user can also request for a book using her own profile.
 
-## 4.15       User password change
-* 	Description: A user can change her password in our system.
-* 	Security: This system ensures the security of its users.
+##  4.15 User password change
+* 	 Description: Admins can change users' password 
+* 	 Security: This system ensures the security of its users.
  
 
 # 5.   Non-Functional Requirements
