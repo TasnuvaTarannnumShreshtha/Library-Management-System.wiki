@@ -4,6 +4,9 @@
 **SRS**
 * [SRS](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/SRS) 
 
+**Use Case**
+* [Use Case](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Use-Case) 
+
 **Meetings**
 
 * [Sprint 1 Planning Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Sprint-1-Planning-Agenda)
