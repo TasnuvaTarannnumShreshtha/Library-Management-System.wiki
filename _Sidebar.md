@@ -1,3 +1,9 @@
+**Home**
+* [Home](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki)
+
+**SRS**
+* [SRS](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/SRS) 
+
 **Meetings**
 
 * [Sprint 1 Planning Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Sprint-1-Planning-Agenda)
