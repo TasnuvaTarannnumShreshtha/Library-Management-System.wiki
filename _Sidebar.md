@@ -16,3 +16,4 @@
 * [Meeting 3 Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-3-Agenda)
 * [Meeting 3 Minutes](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-3-Minutes)
 * [Meeting 4 Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-4-Agenda)
+* [Meeting 4 Minutes](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-4-Minutes)
