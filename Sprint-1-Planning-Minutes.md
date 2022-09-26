@@ -8,7 +8,7 @@
 
 ***
 
-* Dinding initial objectives of the project.
+* Finding initial objectives of the project.
 
 
 ### Actions
