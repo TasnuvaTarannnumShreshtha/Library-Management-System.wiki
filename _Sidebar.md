@@ -1,0 +1,8 @@
+**Meetings**
+
+* [Sprint 1 Planning Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Sprint-1-Planning-Agenda)
+* [Sprint 1 Planning Minutes](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Sprint-1-Planning-Minutes)
+* [Meeting 2 Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-2-Agenda) 
+* [Meeting 2 Minutes](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-2-Minutes)
+* [Meeting 3 Agenda](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-3-Agenda)
+* [Meeting 3 Minutes](https://github.com/TasnuvaTarannnumShreshtha/Library-Management-System/wiki/Meeting-3-Minutes)
