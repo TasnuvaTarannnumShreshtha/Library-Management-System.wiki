@@ -1,5 +1,5 @@
-##  Sprint 1 Planning Agenda
-##  Date/Location: 18th-september-2020 at 10:30 am in Vista Cafe
+###  Sprint 1 Planning Agenda
+###  Date/Location: 18th-september-2020 at 10:30 am in Vista Cafe
 
 
 ### Information Updates/Reminders
