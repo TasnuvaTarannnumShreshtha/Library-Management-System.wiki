@@ -1,1 +1,0 @@
-Scrum meeting details
