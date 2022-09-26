@@ -78,4 +78,22 @@ I will be able to issue books for users through the system.
 
 
 # Change User Password
+As an admin, 
+I will be able to change a registered user's password if required.
+
+## Confirmation/Acceptance
+* Admin is able to change a user's password and set a new one.
+
+## Failing Criteria
+* If the person(user) is not registered under the system.
+
+
 # Admin Logout
+As an admin, 
+I will be able to logout from the sytem.
+
+## Confirmation/Acceptance
+* Admin is able to logout whenver required.
+
+## Failing Criteria
+* If the admin is not registered under the system.
