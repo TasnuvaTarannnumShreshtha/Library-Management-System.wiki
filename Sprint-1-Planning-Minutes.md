@@ -21,3 +21,13 @@
 4. Coding Standard identification.
 5. Finding proper documentation.
 6. Document project details in GitHub wiki pages.
+
+
+| Action   | Allocated team member(s) | Description |
+|----------|--------------------------|-------------|
+| Action-1 |           SAT            |  19/9/2022  |
+| Action-2 |           MH             |  21/9/2022  |
+| Action-3 |           NA             |  24/9/2022  |
+| Action-4 |    TTS, NA, MH, SAT      |  19/9/2022  |
+| Action-5 |         TTS, NA          |  25/9/2022  |
+
